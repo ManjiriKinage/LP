@@ -1,0 +1,123 @@
+SOFTWARE REQUIREMENT SPECIFICATION (SRS)
+ATM SYSTEM
+=================================================
+
+1. INTRODUCTION
+-------------------------------------------------
+1.1 Purpose
+The purpose of this document is to describe the software requirements of the ATM System. It defines system functionality, performance, and constraints for developers, testers, and stakeholders.
+
+1.2 Scope
+The ATM System allows bank customers to perform banking operations such as cash withdrawal, balance enquiry, fund transfer, and PIN change without visiting a bank branch. The system ensures secure and reliable transactions.
+
+1.3 Definitions, Acronyms, and Abbreviations
+ATM - Automated Teller Machine
+PIN - Personal Identification Number
+DB  - Database
+UI  - User Interface
+
+1.4 References
+IEEE Software Requirement Specification Standards
+Banking System Documentation
+
+1.5 Overview
+This document covers functional requirements, non-functional requirements, system models, hardware and software requirements, data requirements, interface requirements, quality requirements, assumptions, and dependencies.
+
+-------------------------------------------------
+2. FUNCTIONAL REQUIREMENTS
+-------------------------------------------------
+- The system shall allow users to insert an ATM card.
+- The system shall authenticate users using a valid PIN.
+- The system shall allow users to withdraw cash.
+- The system shall allow users to check account balance.
+- The system shall allow users to transfer funds.
+- The system shall allow users to change PIN.
+- The system shall display error or success messages.
+- The system shall update account balance after each transaction.
+
+-------------------------------------------------
+3. NON-FUNCTIONAL REQUIREMENTS
+-------------------------------------------------
+3.1 Performance
+- The system shall process transactions within a few seconds.
+
+3.2 Security
+- The system shall encrypt PIN information.
+- The system shall block the card after multiple incorrect PIN attempts.
+
+3.3 Reliability
+- The system shall operate continuously with minimal downtime.
+
+3.4 Usability
+- The system shall be easy to use and user-friendly.
+
+-------------------------------------------------
+4. SYSTEM MODELS
+-------------------------------------------------
+- Use Case Diagram
+- Data Flow Diagram (DFD)
+- Sequence Diagram
+
+-------------------------------------------------
+5. SYSTEM REQUIREMENTS
+-------------------------------------------------
+5.1 Software Requirements
+- Operating System: Windows / Linux
+- Programming Language: Java / C++
+- Database: MySQL / Oracle
+
+5.2 Hardware Requirements
+- Processor
+- ATM Card Reader
+- Keypad
+- Cash Dispenser
+- Receipt Printer
+- Display Screen
+
+-------------------------------------------------
+6. DATA REQUIREMENTS
+-------------------------------------------------
+- Customer account details
+- PIN details
+- Transaction records
+- Account balance information
+
+-------------------------------------------------
+7. INTERFACE REQUIREMENTS
+-------------------------------------------------
+7.1 User Interface
+- PIN entry screen
+- Transaction selection menu
+- Transaction status display
+
+7.2 Hardware Interface
+- Card reader
+- Keypad
+- Cash dispenser
+- Printer
+
+7.3 Software Interface
+- Bank server
+- Database Management System
+
+-------------------------------------------------
+8. QUALITY REQUIREMENTS
+-------------------------------------------------
+- Accuracy of transactions
+- Fast response time
+- High security
+- Easy maintenance
+
+-------------------------------------------------
+9. ASSUMPTIONS AND DEPENDENCIES
+-------------------------------------------------
+9.1 Assumptions
+- Users possess valid ATM cards.
+- ATM is connected to the bank server.
+
+9.2 Dependencies
+- Network connectivity
+- Bank database availability
+
+=================================================
+END OF DOCUMENT

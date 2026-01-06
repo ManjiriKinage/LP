@@ -1,0 +1,86 @@
+COST ESTIMATION FOR ATM SYSTEM
+(SIMPLIFIED – PRACTICAL EXAM VERSION)
+=================================================
+
+1. PROJECT OVERVIEW
+-------------------------------------------------
+The ATM System provides banking services such as:
+- Cash withdrawal
+- Balance enquiry
+- Fund transfer
+- PIN change
+
+The system connects ATM machines with bank servers securely.
+
+-------------------------------------------------
+2. ESTIMATION MODEL USED
+-------------------------------------------------
+Basic COCOMO Model is used.
+
+ATM System is considered a Semi-Detached project
+because it has moderate size and complexity and
+is developed by an experienced team.
+
+-------------------------------------------------
+3. ESTIMATION OF PROJECT SIZE (KLOC)
+-------------------------------------------------
+ATM user interface and transaction logic  : 20 KLOC
+Backend integration and APIs              : 30 KLOC
+Security features                         : 10 KLOC
+
+Total Estimated Size                      : 60 KLOC
+
+-------------------------------------------------
+4. EFFORT ESTIMATION
+-------------------------------------------------
+COCOMO Effort Formula:
+E = a × (KLOC)^b
+
+For Semi-Detached projects:
+a = 3.0
+b = 1.12
+
+E = 3.0 × (60)^1.12
+E ≈ 293 person-months
+
+-------------------------------------------------
+5. DEVELOPMENT TIME
+-------------------------------------------------
+Development Time Formula:
+T = 2.5 × (Effort)^0.35
+
+T ≈ 17 months
+
+-------------------------------------------------
+6. COST ESTIMATION (IN INDIAN RUPEES)
+-------------------------------------------------
+Assume:
+Average cost per developer per month = ₹80,000
+
+Total Development Cost:
+= 293 × 80,000
+= ₹23,44,00,000
+= ₹2.34 Crore (Approx)
+
+-------------------------------------------------
+7. ADDITIONAL COSTS
+-------------------------------------------------
+Hardware and Deployment Cost:
+₹50,00,000 – ₹1,00,00,000
+
+Maintenance Cost:
+10–20% of development cost per year
+
+-------------------------------------------------
+8. FINAL COST ESTIMATION
+-------------------------------------------------
+Development Cost        : ₹2.34 Crore
+Hardware & Deployment   : ₹0.50 – ₹1.00 Crore
+
+-------------------------------------------------
+TOTAL ESTIMATED COST
+-------------------------------------------------
+₹2.84 – ₹3.34 Crore (Approx)
+
+=================================================
+END OF DOCUMENT

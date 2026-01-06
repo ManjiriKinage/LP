@@ -1,0 +1,122 @@
+PROJECT MANAGEMENT PROCESS
+ATM SYSTEM (AGILE METHODOLOGY)
+=================================================
+
+1. PROJECT OVERVIEW
+-------------------------------------------------
+The ATM System project aims to provide secure and reliable banking services such as cash withdrawal, balance enquiry, fund transfer, and PIN change. The project is developed using Agile methodology to ensure flexibility, faster delivery, and continuous improvement.
+
+-------------------------------------------------
+2. AGILE METHODOLOGY USED
+-------------------------------------------------
+- Agile Scrum Model
+- Iterative and incremental development
+- Continuous customer feedback
+- Frequent testing and delivery
+
+-------------------------------------------------
+3. AGILE ROLES
+-------------------------------------------------
+Product Owner
+- Collects and prioritizes requirements
+- Maintains product backlog
+
+Scrum Master
+- Ensures Agile practices are followed
+- Removes obstacles faced by the team
+
+Development Team
+- Designs, develops, and tests ATM features
+
+-------------------------------------------------
+4. AGILE TOOLS USED
+-------------------------------------------------
+- Jira / Trello : Task and sprint tracking
+- Git & GitHub : Version control
+- Slack / Microsoft Teams : Communication
+- Burndown Chart : Progress tracking
+
+-------------------------------------------------
+5. AGILE PROJECT PHASES
+-------------------------------------------------
+
+5.1 Requirement Gathering (Product Backlog)
+Requirements are written as user stories.
+
+Example User Stories:
+- As a user, I want to withdraw cash so that I can access money.
+- As a user, I want to check my account balance securely.
+- As a user, I want to change my PIN.
+
+-------------------------------------------------
+5.2 Sprint Planning
+- Project divided into short sprints (2–3 weeks)
+- Sprint goals are defined
+
+Sprint Example:
+- Sprint 1: Card validation and PIN verification
+- Sprint 2: Cash withdrawal and balance enquiry
+- Sprint 3: Fund transfer and PIN change
+
+-------------------------------------------------
+5.3 Sprint Execution
+- Development, testing, and integration are done within the sprint
+- Code is committed regularly to GitHub
+
+-------------------------------------------------
+5.4 Daily Stand-Up Meeting
+Daily short meeting to discuss:
+- Work completed
+- Work planned
+- Issues or blockers
+
+-------------------------------------------------
+5.5 Sprint Review
+- Completed ATM features are demonstrated
+- Feedback is collected from stakeholders
+
+-------------------------------------------------
+5.6 Sprint Retrospective
+- Team discusses improvements
+- Lessons learned are documented
+
+-------------------------------------------------
+6. INCREMENTAL DELIVERY
+-------------------------------------------------
+Each sprint delivers a working module of the ATM System. The system functionality increases gradually with each sprint.
+
+-------------------------------------------------
+7. TESTING IN AGILE
+-------------------------------------------------
+- Continuous testing during development
+- Unit Testing
+- Integration Testing
+- User Acceptance Testing (UAT)
+
+-------------------------------------------------
+8. RISK MANAGEMENT
+-------------------------------------------------
+- Network failure
+- Security threats
+- Hardware issues
+
+Risks are minimized through early testing and regular monitoring.
+
+-------------------------------------------------
+9. DOCUMENTATION
+-------------------------------------------------
+- Product Backlog
+- Sprint Backlog
+- User Stories
+- Test Reports
+
+-------------------------------------------------
+10. BENEFITS OF AGILE FOR ATM SYSTEM
+-------------------------------------------------
+- Faster development
+- Improved security
+- Easy requirement changes
+- High customer satisfaction
+
+=================================================
+END OF DOCUMENT
